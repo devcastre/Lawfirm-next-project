@@ -19,7 +19,7 @@ export const Navbar = () => {
 
   return (
 
-    <nav className="container navbar navbar-expand-lg navbar-dark bg-transparent shadow-sm px-1 px-md-4">
+    <nav className={`container sticky-top navbar navbar-expand-lg navbar-dark shadow-sm px-1 px-md-4 ${styles.navCont}`}>
       <div className="container-fluid">
         <Link className="navbar-brand fw-bold text-white font-fam mt-lg-4" href="/">
           LawfulFill

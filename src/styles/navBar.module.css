@@ -1,4 +1,7 @@
 
+.navCont{
+  background: var(--background);
+}
 
 .navAnim {
   position: relative;

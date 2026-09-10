@@ -1,0 +1,43 @@
+
+
+.searchBar{
+    width: 100%;
+    border: 2px solid white;
+    border-radius: 100px;
+    outline: none;
+
+}
+
+.categories{
+    background: var(--primaryColor);
+    border: none;
+    outline: none;
+}
+
+.dropdownBtn{
+    height: 40px;
+    width: 210px;
+    background: var(--primaryColor);
+}
+
+.arrowImg{
+    right: 8px;
+}
+
+.dropdownList{
+    top: 100%;
+    left: 0;
+    z-Index: 1000;
+    background-color: white;
+}
+
+.dropdownItem{
+    cursor: pointer;
+    height: fit-content;
+    width: 100%;
+    background: var(--primaryColor);
+}
+
+.dropdownItem:hover{
+    background: var(--teriaryColor); 
+}

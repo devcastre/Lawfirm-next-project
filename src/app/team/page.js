@@ -7,10 +7,12 @@ import { useEffect, useState } from 'react';
 
 
 import styles from "./card.module.css"
+import ListControls from '@/Components/ListControls';
 
 
 export default function TeamPage() {
   const [lawyers, setLawyers] = useState([]);
+  const [filteredLawyer, setFilteredLawyer] = useState([])
 
   useEffect(() => {
     fetch('/data/team.json')
@@ -22,10 +24,19 @@ export default function TeamPage() {
   return (
     <main className='container d-flex flex-column align-items-center m-2 m-md-4'>
       <div className='container d-flex flex-column text-white my-5 mx-1 mx-sm-3 px-lg-5 gap-5'>
-        <h1 className='font-fam' data-aos="fade" data-aos-duration="1500">Our Team</h1>
+        <div className='row justify-content-between align-items-center gap-sm-0 gap-3'>
+
+          <h1 className='text-nowrap font-fam col-12 col-lg-3' data-aos="fade" data-aos-duration="1500">Our Team</h1>
+          <div className='col-12 col-lg-7'>
+            <ListControls 
+              allLawyers={lawyers}
+              onFilter={setFilteredLawyer}
+            />            
+          </div>
+        </div>
         
         <div className='row g-3 justify-content-center justify-content-lg-start'>
-          {lawyers.map((lawyer, index) => (
+          {filteredLawyer.map((lawyer, index) => (
             <div 
               key={lawyer.id} 
               className="col-6 col-md-4 col-lg-3"
