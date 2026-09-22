@@ -25,19 +25,19 @@ export const Aboutsection = () => {
 
             <div className='col-12 col-md-6 row px-sm-4 py-2 g-4'>
 
-              <div className='col-6 d-flex flex-column align-items-center justify-content-between' data-aos="fade-zoom-in" data-aos-duration="500" data-aos-delay="300">
+              <div className='col-6 d-flex flex-column align-items-center justify-content-between' data-aos="fade-zoom-in" data-aos-duration="500">
                 <h6 className='text-center font-fam'>Years Experience</h6>
                 <h2>5 Years</h2>
               </div>
-              <div className='col-6 d-flex flex-column align-items-center justify-content-between' data-aos="fade-zoom-in" data-aos-duration="500" data-aos-delay="500">
+              <div className='col-6 d-flex flex-column align-items-center justify-content-between' data-aos="fade-zoom-in" data-aos-duration="500" data-aos-delay="150">
                 <h6 className='text-center font-fam'>Employees</h6>
                 <h2>40+</h2>
               </div>
-              <div className='col-6 d-flex flex-column align-items-center justify-content-between' data-aos="fade-zoom-in" data-aos-duration="500" data-aos-delay="700">
+              <div className='col-6 d-flex flex-column align-items-center justify-content-between' data-aos="fade-zoom-in" data-aos-duration="500" data-aos-delay="300">
                 <h6 className='text-center font-fam'>Awards</h6>
                 <h2>50+</h2>
               </div>
-              <div className='col-6 d-flex flex-column align-items-center justify-content-between' data-aos="fade-zoom-in" data-aos-duration="500" data-aos-delay="900">
+              <div className='col-6 d-flex flex-column align-items-center justify-content-between' data-aos="fade-zoom-in" data-aos-duration="500" data-aos-delay="450">
                 <h6 className='text-center font-fam'>Cases</h6> 
                 <h2>450+</h2>                
               </div>

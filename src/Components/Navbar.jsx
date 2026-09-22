@@ -1,11 +1,8 @@
 'use client'
 
 
-import React from 'react'
-
-
-
 import Link from 'next/link';
+import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { navLinks } from '@/config/links';
 
@@ -13,14 +10,38 @@ import styles from '../styles/navBar.module.css'
 
 
 
+
+
 export const Navbar = () => {
     
     const pathName = usePathname();
 
+    useEffect(() => {
+      const closeNavbar = async () => {
+        
+        const { default: Collapse } = await import(
+          'bootstrap/js/dist/collapse'
+        )
+
+        const navbar = document.getElementById('navbarNav')
+
+        if (navbar) {
+          const collapse = Collapse.getInstance(navbar)
+
+          if (collapse) {
+            collapse.hide()
+          }
+        }
+      }
+
+      closeNavbar()
+    }, [pathName])
+
+
   return (
 
-    <nav className={`container sticky-top navbar navbar-expand-lg navbar-dark shadow-sm px-1 px-md-4 ${styles.navCont}`}>
-      <div className="container-fluid">
+    <nav className={`w-100 sticky-top navbar navbar-expand-lg navbar-dark shadow-sm px-1 px-md-4 ${styles.navCont}`}>
+      <div className="w-100 container-fluid">
         <Link className="navbar-brand fw-bold text-white font-fam mt-lg-4" href="/">
           LawfulFill
         </Link>
@@ -34,7 +55,7 @@ export const Navbar = () => {
           <span className="navbar-toggler-icon"></span>
         </button>
 
-        <div className="collapse navbar-collapse mt-4" id="navbarNav">
+        <div className="collapse navbar-collapse mt-3" id="navbarNav">
           <ul className="navbar-nav ms-auto gap-3 gap-lg-4">
             {navLinks.map((link) => {
               const isActive = pathName === link.href;

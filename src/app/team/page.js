@@ -54,7 +54,7 @@ export default function TeamPage() {
                     className={`card-img-top ${styles.cardImg}`}
                   />
                   <div className="card-body position-absolute bottom-0 w-100 text-white">
-                    <h5>{lawyer.name}</h5>
+                    <h5 className='fs-6 fs-md-5'>{lawyer.name}</h5>
                     <p>{lawyer.role}</p>
                   </div>
                 </div>
