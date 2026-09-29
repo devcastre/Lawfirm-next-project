@@ -1,45 +1,22 @@
 'use client'
 
-
-import Link from 'next/link';
-import { useEffect } from 'react';
-import { usePathname } from 'next/navigation';
-import { navLinks } from '@/config/links';
+import Link from 'next/link'
+import { useEffect, useState } from 'react'
+import { usePathname } from 'next/navigation'
+import { navLinks } from '@/config/links'
 
 import styles from '../styles/navBar.module.css'
 
-
-
-
-
 export const Navbar = () => {
-    
-    const pathName = usePathname();
+  const pathName = usePathname()
+  const [isOpen, setIsOpen] = useState(false)
 
-    useEffect(() => {
-      const closeNavbar = async () => {
-        
-        const { default: Collapse } = await import(
-          'bootstrap/js/dist/collapse'
-        )
 
-        const navbar = document.getElementById('navbarNav')
-
-        if (navbar) {
-          const collapse = Collapse.getInstance(navbar)
-
-          if (collapse) {
-            collapse.hide()
-          }
-        }
-      }
-
-      closeNavbar()
-    }, [pathName])
-
+  useEffect(() => {
+    setIsOpen(false)
+  }, [pathName])
 
   return (
-
     <nav className={`w-100 sticky-top navbar navbar-expand-lg navbar-dark shadow-sm px-1 px-md-4 ${styles.navCont}`}>
       <div className="w-100 container-fluid">
         <Link className="navbar-brand fw-bold text-white font-fam mt-lg-4" href="/">
@@ -49,31 +26,33 @@ export const Navbar = () => {
         <button
           className="navbar-toggler border-0 shadow-none"
           type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded={isOpen}
+          aria-label="Toggle navigation"
+          onClick={() => setIsOpen((prev) => !prev)}
         >
           <span className="navbar-toggler-icon"></span>
         </button>
 
-        <div className="collapse navbar-collapse mt-3" id="navbarNav">
+        <div className={`collapse navbar-collapse mt-3 ${isOpen ? 'show' : ''}`} id="navbarNav">
           <ul className="navbar-nav ms-auto gap-3 gap-lg-4">
             {navLinks.map((link) => {
-              const isActive = pathName === link.href;
+              const isActive = pathName === link.href
 
               return (
-                <li key={link.href} className="nav-item ">
+                <li key={link.href} className="nav-item">
                   <Link
                     href={link.href}
-                    className={`nav-link ${styles.navAnim} text-white ${isActive ? `${styles.activeLink}` : ""}`}
+                    className={`nav-link ${styles.navAnim} text-white ${isActive ? styles.activeLink : ''}`}
                   >
                     {link.name}
                   </Link>
                 </li>
-              );
+              )
             })}
           </ul>
         </div>
-      </div>        
+      </div>
     </nav>
   )
 }
