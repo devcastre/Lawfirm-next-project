@@ -10,7 +10,7 @@ import { firmLinks } from '@/config/firmlinks';
 
 export const Footer = () => {
   return (
-    <footer className="bg-light py-4 mt-5 mx-2 mx-md-4 rounded-top">
+    <footer className="w-100 bg-light py-4 mt-5 mx-2 mx-md-4">
       <div className="container py-4 px-5">
         <div className="row g-4">
 
