@@ -86,7 +86,7 @@ export default function ContactUsPage() {
 
   return (
     <main className='container d-flex flex-column flex-lg-row justify-content-center align-items-center text-white my-5 gap-4'>
-        <div className='d-flex flex-column p-4 m-2' data-aos="fade-up" data-aos-duration="1500">
+        <div className='d-flex flex-column p-4 m-2' data-aos="fade-up" data-aos-duration="1000">
             <h2 className='font-fam'>Start Your Consultation</h2>
             <p>Speak with our legal team today for guidance, support, and clarity on your case.</p>
             <div className='py-4 d-flex flex-column gap-1'>

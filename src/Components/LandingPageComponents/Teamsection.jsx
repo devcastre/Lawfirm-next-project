@@ -77,7 +77,7 @@ export function Teamsection() {
             className="flex-shrink-0"
             style={{ width: '75%', maxWidth: '260px' }}
             data-aos="fade-up"
-            data-aos-delay={index * 150}
+            data-aos-delay={index * 100}
           >
             <Link
               href={`/team/${lawyer.id}`}

@@ -6,7 +6,7 @@ import styles from "../styles/accordion.module.css"
 
 export const Accordion = () => {
   return (
-    <div className="accordion accordion-flush" id="accordionFlushExample" data-aos='fade-left'>
+    <div className="accordion accordion-flush" id="accordionFlushExample" data-aos='fade'>
         <div className={`accordion-item ${styles.accordionItem}`}>
             <h2 className="accordion-header">
                 <button className={`accordion-button collapsed ${styles.accordionButton}`} type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">

@@ -26,7 +26,7 @@ export default function TeamPage() {
       <div className='container d-flex flex-column text-white my-5 mx-1 mx-sm-3 px-lg-5 gap-5'>
         <div className='row justify-content-between align-items-center gap-sm-0 gap-3'>
 
-          <h1 className='text-nowrap font-fam col-12 col-lg-3' data-aos="fade" data-aos-duration="1500">Our Team</h1>
+          <h1 className='text-nowrap font-fam col-12 col-lg-3' data-aos="fade" data-aos-duration="1000">Our Team</h1>
           <div className='col-12 col-lg-7'>
             <ListControls 
               allLawyers={lawyers}
@@ -41,7 +41,7 @@ export default function TeamPage() {
               key={lawyer.id} 
               className="col-6 col-md-4 col-lg-3"
               data-aos="fade-up"
-              data-aos-delay={index * 150}
+              data-aos-delay={index * 100}
               >
 
               <Link href={`/team/${lawyer.id}`} className="text-decoration-none">

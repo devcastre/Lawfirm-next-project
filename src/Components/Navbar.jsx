@@ -18,8 +18,8 @@ export const Navbar = () => {
 
   return (
     <nav className={`w-100 sticky-top navbar navbar-expand-lg navbar-dark shadow-sm px-1 px-md-4 ${styles.navCont}`}>
-      <div className="w-100 container-fluid">
-        <Link className="navbar-brand fw-bold text-white font-fam mt-lg-4" href="/">
+      <div className="w-100 container-fluid d-flex flex-row align-items-center p-2">
+        <Link className="navbar-brand fw-bold text-white font-fam" href="/">
           LawfulFill
         </Link>
 
@@ -34,7 +34,7 @@ export const Navbar = () => {
           <span className="navbar-toggler-icon"></span>
         </button>
 
-        <div className={`collapse navbar-collapse mt-3 ${isOpen ? 'show' : ''}`} id="navbarNav">
+        <div className={`collapse navbar-collapse ${isOpen ? 'show' : ''}`} id="navbarNav">
           <ul className="navbar-nav ms-auto gap-3 gap-lg-4">
             {navLinks.map((link) => {
               const isActive = pathName === link.href

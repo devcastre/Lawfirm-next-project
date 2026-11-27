@@ -19,14 +19,14 @@ export const Hero = () => {
           <div className="row d-flex flex-fill">
 
             <div className='col-12 col-md-6 d-flex flex-column text-center text-md-start px-4 py-2'>
-              <h1 className='font-fam' data-aos="fade-up" data-aos-duration="1500">Legal Support You Can Trust</h1>
+              <h1 className='font-fam' data-aos="fade-up" data-aos-duration="1000">Legal Support You Can Trust</h1>
             </div>
 
 
             <div className='col-12 col-md-6 d-flex flex-column text-center text-md-end align-items-center align-items-md-end text-md-end px-4 py-2'>
-              <p data-aos="fade-up" data-aos-duration="1500">Clear advice, strong representation, and a team that stands with you every step of the way.</p>
+              <p data-aos="fade-up" data-aos-duration="1000">Clear advice, strong representation, and a team that stands with you every step of the way.</p>
               <Link href={moreLawyersLink.href}>
-                <button className='text-white px-4 py-2 border-0' data-aos="fade-up" data-aos-duration="1500">Request a Consultation</button>
+                <button className='text-white px-4 py-2 border-0' data-aos="fade-up" data-aos-duration="1000">Request a Consultation</button>
               </Link>
               
             </div>
