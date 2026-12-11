@@ -3,10 +3,10 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import "./globals.css";
 
 import { Roboto_Serif, Poppins } from "next/font/google";
-import { Navbar } from '../Components/Navbar';
-import { Footer } from '../Components/Footer';
-import BootstrapJSClient from './BootstrapJSClient';
-import AOSProvider from './aosCaster';
+import { Navbar } from '@/Components/Navbar';
+import { Footer } from '@/Components/Footer';
+import BootstrapJSClient from '@/app/BootstrapJSClient';
+import AOSProvider from '@/app/aosCaster';
 
 
 const robotoSerif = Roboto_Serif({

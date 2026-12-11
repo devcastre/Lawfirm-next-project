@@ -1,6 +1,7 @@
 
 .navCont{
   background: var(--background);
+  max-width: 1280px;
 }
 
 .navAnim {

@@ -1,8 +1,6 @@
 
 
-import React from 'react'
-
-import styles from "./aboutus.module.css";
+import styles from "@/app/about/aboutus.module.css";
 
 
 export default function AboutPage() {

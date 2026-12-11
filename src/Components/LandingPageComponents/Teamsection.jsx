@@ -64,7 +64,7 @@ export function Teamsection() {
 
       <div
         ref={scrollRef}
-        className="d-flex flex-nowrap justify-content-start overflow-auto gap-3 px-3 px-sm-0 w-auto"
+        className="d-flex flex-nowrap justify-content-start overflow-auto gap-3 px-0 px-md-3 w-auto"
         style={{ scrollbarWidth: 'none', cursor: 'grab' }}
         onMouseDown={onMouseDown}
         onMouseMove={onMouseMove}

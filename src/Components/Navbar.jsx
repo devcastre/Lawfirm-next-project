@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { navLinks } from '@/config/links'
 
-import styles from '../styles/navBar.module.css'
+import styles from '@/Components/navBar.module.css'
 
 export const Navbar = () => {
   const pathName = usePathname()

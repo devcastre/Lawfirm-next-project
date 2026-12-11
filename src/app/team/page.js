@@ -6,8 +6,8 @@ import Link from 'next/link'
 import { useEffect, useState } from 'react';
 
 
-import styles from "./card.module.css"
-import ListControls from '@/Components/ListControls';
+import styles from "@/app/team/card.module.css"
+import ListControls from '@/Components/team-section/ListControls';
 
 
 export default function TeamPage() {

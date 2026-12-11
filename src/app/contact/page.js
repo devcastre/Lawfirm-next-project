@@ -3,7 +3,7 @@
 import React, { useState } from 'react'
 
 import Image from 'next/image'
-import styles from './contactUs.module.css'
+import styles from '@/app/contact/contactUs.module.css'
 
 export default function ContactUsPage() {
 

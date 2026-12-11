@@ -1,7 +1,7 @@
 'use client'
 
 
-import styles from "../styles/accordion.module.css"
+import styles from "@/Components/services-section/accordion.module.css"
 
 
 export const Accordion = () => {

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import styles from '../styles/listcontrol.module.css'
+import styles from '@/Components/team-section/listcontrol.module.css'
 import Image from "next/image";
 
 const options = [
