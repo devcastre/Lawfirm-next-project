@@ -130,7 +130,7 @@ export default function ContactUsPage() {
                 name="name" 
                 value={form.name} 
                 onChange={handleForm}
-                placeholder="Firstname - Middlename - Lastname"
+                placeholder="Monkey D. Luffy"
                 className={`rounded-1 px-3 py-2 ${styles.contactInput}`}
                 />
                 {errors.name && <span className="fst-italic text-warning small mt-1">{errors.name}</span>}
@@ -160,7 +160,7 @@ export default function ContactUsPage() {
                 name="contact" 
                 value={form.contact} 
                 onChange={handleForm}
-                placeholder="0000-000-0000"
+                placeholder="0987-654-3210"
                 className={`rounded-1 px-3 py-2 ${styles.contactInput}`}
                 />
                 {errors.contact && <span className="fst-italic text-warning small mt-1">{errors.contact}</span>}

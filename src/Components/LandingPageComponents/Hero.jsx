@@ -15,7 +15,7 @@ export const Hero = () => {
   return (
     <div className={`d-flex w-100 justify-content-center align-items-end rounded-1 px-md-5 py-3 ${styles.heroSection}`}     data-aos="fade">
 
-        <div className={`text-white mx-1 mb-3 m-sm-3 d-flex flex-fill ${styles.heroContent}`}>
+        <div className={`text-white mx-1 mb-5 m-sm-3 d-flex flex-fill ${styles.heroContent}`}>
           <div className="row d-flex flex-fill">
 
             <div className='col-12 col-md-6 d-flex flex-column text-center text-md-start px-4 py-2'>

@@ -10,9 +10,9 @@ export const navLinks = [
 
 
 export const footerLinks = [
-    {name:'Privacy and Policy', href:'/privacyAndPolicy'},
-    {name:'FAQs', href:'/faqs'},
-    {name:'Terms of Services', href:'/termsOfServices'},
+    {name:'Privacy and Policy', href:'/privacyandpolicy'},
+    {name:'FAQs', href:'/FAQs'},
+    {name:'Terms of Services', href:'/termsofservices'},
 ];
 
 export const footer2Links = [
